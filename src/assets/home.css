@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+/* Accent Font: Poppins - For headings and emphasis */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+/* Monospace Font: JetBrains Mono - For code snippets */
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+
+:root {
+  /* Darker Calm & Professional Palette */
+   --color-primary-blue: #2563eb;        /* Blue 600 */
+  --color-primary-blue-dark: #1d4ed8;   /* Blue 700 */
+  --color-primary-blue-light: #3b82f6;  /* Blue 500 */
+  --color-primary-teal: #14b8a6;        /* Teal 600 */
+  --color-primary-teal-dark: #0d9488;   /* Teal 700 */        /* Dark bluish-gray for text */
+
+
+
+    --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  
+  /* ========== ACCENT COLORS ========== */
+  --color-blue-50: #eff6ff;
+  --color-blue-100: #dbeafe;
+  --color-blue-600: #2563eb;
+  --color-blue-700: #1d4ed8;
+  
+  --color-teal-100: #ccfbf1;
+  --color-teal-600: #14b8a6;
+  
+  --color-green-500: #22c55e;
+
+  --font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', monospace;
+}
+
+.home_section{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    position: relative;
+}
+.info{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+      background-color: var(--color-gray-100);
+}
+#myname{
+ text-align: center;
+ padding: 5px;
+  max-width:90%;
+}
+.info h1{
+    font-family: var(--font-primary);
+    /* color: var(--color-primary-teal-dark); */
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    word-spacing: 5px;
+}
+#intro{
+ text-align: center;
+ width: 90%;
+}
+.info p{
+    font-family: var(--font-primary);
+    font-size: 1.3em;
+    line-height: 1.5em;
+    text-align: center;
+}
+.home_btn{
+    margin-top: 20px;
+    display: flex;
+    gap: 8px;
+}
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 0.5em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  /* background-color: var(--color-primary-teal-dark); */
+  color: white;
+  font-family: var(--font-primary);
+  cursor: pointer;
+  transition: border-color 0.25s;
+  box-shadow: 1px 8px 19px 0px rgba(45,87,201,0.5); 
+}
+.location{
+    padding-top: 20px;
+    width: 90%;
+    padding: 10px;
+    font-size: 0.8em;;
+    color: var(--color-gray-500);
+    font-family: var(--font-mono);
+}
+/* .side_pic{
+
+    width: 38%;
+    height: 300px;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding-right: 20px;
+} */
+/* .side_pic .img_box img{
+    width: 100%;
+    max-height: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 3px 4px 6px rgb(26, 46, 53);
+}
+.side_pic .img_box {
+    width: 100%;
+    height: 200px;
+    display: flex;
+
+} */
