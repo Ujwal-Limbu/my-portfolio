@@ -15,7 +15,7 @@ function Contact() {
     return (
         <>
 
-        <div className='grid grid-cols-2 md:grid-cols-2 lg:grid-cols-2 gap-3 items-center justify-center mt-6 '>
+        <div className='grid grid-cols-2 md:grid-cols-2 lg:grid-col-2 gap-3 items-center justify-center mt-6 '>
             <div className='flex flex-col items-center justify-center h-40'>
             <span className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1d6bd8]">{text}<span className="text-amber-700"><Cursor cursorStyle="|"/></span></span>
           

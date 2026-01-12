@@ -22,7 +22,7 @@ function Navbar() {
     return (
         <>
         <header id="topheader">
-            <div id="logo" className="text-2xl font-bold text-[#2d57c9]"> UJWAL LIMBU</div>
+            <div id="logo" className="text-2xl font-bold text-teal-500">UJWAL LIMBU</div>
             <nav className="navbar">
                 {open &&   <Dropdown />}
                 <div id="bar" onClick={()=> setopen(!open)}>

@@ -7,13 +7,13 @@ import Project from '../components/projects'
 function Home() {
     return (
         <>
-        <section className='home_sectio'>
+        <section className='home_section bg-slate-900'>
             <div className='info'>
                 <div id='myname'>
-                    <h1 className='text-[#2d57c9]'>Frontend Developer</h1>
+                    <h1 className='text-[#2d57c9] text-2xl md:text-4xl lg:text-5xl font-bold'>Frontend Developer</h1>
                 </div>
                 <div id='intro' >
-                    <p>Hi, I'm Ujwal Limbu
+                    <p className='text-white'>Hi, I'm Ujwal Limbu
                     Frontend Developer | React Learner
                     I build clean and interactive web experiences.</p>
                 </div>
@@ -30,18 +30,18 @@ function Home() {
             </div> */}
         </section >
         
-        <section className=' p-5'>
-            <h1 className='font-bold text-2xl md:text-3xl lg:text-4xl py-4 text-gray-600 '>Technical Skills</h1>
+        <section className=' p-5  bg-slate-900'>
+            <h1 className='font-bold text-2xl md:text-3xl lg:text-4xl py-4 text-white '>Technical Skills</h1>
             <Technicalskill />
         </section>
-        <section className='p-5'>
-            <h1 className='font-bold text-2xl md:text-3xl lg:text-4xl py-4 text-gray-600'><i class="fa-regular fa-briefcase"></i>Experience</h1>
+        <section className='p-5  bg-slate-900'>
+            <h1 className='font-bold text-2xl md:text-3xl lg:text-4xl py-4 text-white'><i class="fa-regular fa-briefcase"></i>Experience</h1>
             <Experience/>
         </section>
-        <section id="project_section" className='p-5'>
-           <div className=' mb-3'>
-           <h1 className=' text-2xl md:text-3xl lg:text-4xl text-[#0d9488] font-bold '>Featured Projects</h1>
-           <p className='text-1xl md:text-2xl lg:text-2xl'>Here are some of my recent projects that showcase my skills and experience</p>
+        <section id="project_section" className='p-5 bg-slate-900'>
+           <div className=' mb-3 '>
+           <h1 className=' text-2xl md:text-3xl lg:text-4xl text-white font-bold '>Featured Projects</h1>
+           <p className='text-1xl md:text-2xl lg:text-2xl text-teal-500'>Here are some of my recent projects that showcase my skills and experience</p>
            </div>
             <Project />
         </section>

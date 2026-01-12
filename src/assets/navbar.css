@@ -1,63 +1,72 @@
-
-
 #topheader{
     display: flex;
     align-items: center;
     height: 80px;
     justify-content: space-between;
-    color: black;
-    border-bottom:0.04em solid gray;
-    padding:0px 30px 0px 30px;
+    color: #e5e7eb; /* gray-200 */
+    border-bottom: 0.04em solid #334155; /* slate-700 */
+    padding: 0px 30px;
     position: sticky;
     top: 0px;
-    background-color: transparent;
+    background-color: #0f172a; /* slate-900 transparent */
     backdrop-filter: blur(6px);
     z-index: 99;
 }
+
 .navbar{
     display: flex;
     align-items: center;
-    color: black;
+    color: #e5e7eb;
 }
- .link_ul{
-   display: flex;
-   flex-direction: column;
-   position: absolute;
-   top: 55px;
-   right: 0px;
-   max-height: 0px;
-   gap: 1.5em;
-   overflow: hidden;
-   transition: max-height 5s ease-out;
- }
- .link_ul.open{
-    z-index: +2;
+
+.link_ul{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: absolute;
+    top: 55px;
+    right: 5px;
+    max-height: 0px;
+    gap: 1.5em;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    background-color: #020617; /* slate-950 */
+    margin-top: 5px;
+    padding: 10px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.link_ul.open{
+    z-index: 2;
     max-height: 500px;
-    padding: 0px;
 }
+
 .link_ul li{
     list-style: none;
-    text-decoration: none;
     padding-right: 10px;
 }
+
 .link_ul li a{
     font-size: larger;
-    display: inline-block;
     text-decoration: none;
-}
-.link_ul li a:hover{
-    color: rgb(81, 80, 80);
+    color: #e5e7eb;
 }
 
+.link_ul li a:hover{
+    color: #14b8a6; /* teal-500 */
+}
 
 @media (min-width: 768px) {
- .navbar{
-    display: flex;
-}
-.link_ul{
-    display: flex !important;
-    flex-direction: row;
-    gap: 1.5em;
-    position: static;
-}
+    .navbar{
+        display: flex;
+    }
+    .link_ul{
+        display: flex !important;
+        flex-direction: row;
+        gap: 1.5em;
+        position: static;
+        background-color: transparent;
+        border: none;
+    }
 }
