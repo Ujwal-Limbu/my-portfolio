@@ -17,29 +17,6 @@
    box-shadow: 1px 8px 19px 0px rgba(1, 3, 6, 0.5); 
 }
 
-@keyframes helloWave {
-  0% {
-    transform: translateX(0) rotate(0deg);
-  }
-  25% {
-    transform: translateX(-8px) rotate(-6deg);
-  }
-  50% {
-    transform: translateX(0) rotate(0deg);
-  }
-  75% {
-    transform: translateX(8px) rotate(6deg);
-  }
-  100% {
-    transform: translateX(0) rotate(0deg);
-  }
-}
-
-.hello-wave {
-  animation: helloWave 1.8s linear infinite;
-  transform-origin: center;
-}
-
 /*
 .logo {
   height: 6em;

@@ -8,38 +8,93 @@ function Contact() {
         typeSpeed:120,
         deleteSpeed:80,
     })
-     const handleSubmit = (e) => {
-  e.preventDefault(); //  prevents default behavior
-  console.log("Form submitted");
+const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  const formData = {
+    name: e.target.Name.value,
+    email: e.target.Email.value,
+    message: e.target.msg.value,
+  };
+
+  const res= await fetch("https://script.google.com/macros/s/AKfycbw53wdAZ9wx37Lb1MWcOFnuFEcGsFnyjWHJkm8sDwC1AzbnXSkc-n59Vq4A2YNyi6Pt/exec", {
+    method: "POST",
+    body: JSON.stringify(formData),
+  });
+   const result = await res.json()
+    if(result.success){
+        const span=document.getElementById("success")
+        span.innerText="message sent successfully!!"
+        setInterval(() => {
+            span.innerText="";
+        }, 3000);
+        
+        e.target.reset();
+    }else{
+        alert("something went wrong!!!")
+    }
+  
 };
     return (
         <>
+<div className="max-w-6xl mx-auto px-4 mt-24 ">
+  <div className="grid grid-cols-1 md:grid-cols-2 items-center ">
 
-        <div className='grid grid-cols-2 md:grid-cols-2 lg:grid-col-2 gap-3 items-center justify-center mt-6 '>
-            <div className='flex flex-col items-center justify-center h-40'>
-            <span className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#1d6bd8]">{text}<span className="text-amber-700"><Cursor cursorStyle="|"/></span></span>
-          
-            </div>
-            <div  className=' flex items-center justify-start h-40 '>
-         <img src={hello} alt="" className="w-40 md:w-56 lg:w-64 h-auto max-w-full hello-wave"/>        
+    {/* Left Content */}
+    <div className="text-white space-y-6">
+      <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold ">
+        Let’s <span className="text-blue-400">Connect</span>
+      </h1>
+
+      <p className="text-gray-300 text-sm md:text-2xl lg:text-2xl max-w-md">
+        Have a project in mind or just want to say hello?  
+        My inbox is always open.
+      </p>
+  {/* email */}
+      <div className="text-sm">
+        <p className="flex items-center gap-3  font-light">
+          <span className="w-9 h-9 rounded-full bg-blue-500/20 flex items-center justify-center">
+            <i className="fa-solid fa-paper-plane text-blue-400"></i>
+          </span>
+           ujwallimbtt@gmail.com
+        </p>
+{/* phone */}
+        <p className="flex items-center gap-3 py-3  font-light">
+          <span className="w-9 h-9 rounded-full bg-blue-500/20 flex items-center justify-center">
+            <i className="fa-solid fa-phone text-blue-400"></i>
+          </span>
+          9761757455
+        </p>
+      </div>
     </div>
-        </div>
-  <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 items-center justify-center mt-2 mb-5 md:mb-0 lg:mb-0 border-gray-500'>
-   <div className="flex flex-col items-center justify-center p-6 rounded-2xl">
-             <h1 className="font-bold text-2xl md:text-3xl lg:text-4xl text-gray-900">CONTACT ME</h1>
-            <div className="pl-3 text-sm text-gray-900">
-             <p><i className="fa-solid fa-paper-plane"></i>ujwallimbtt@gmail.com</p>
-            <p> <i className="fa-regular fa-phone"></i>9761757455</p></div>
+
+    {/* Form Card */}
+    <div className="relative">
+      {/* Glow */}
+      <div className="absolute -inset-1 bg-linear-to-r from-blue-500 to-purple-600 rounded-3xl blur opacity-30 -z-1"></div>
+
+      <div className=" bg-white/90 backdrop-blur-xl rounded-3xl p-8">
+        <form onSubmit={handleSubmit} className="space-y-3 ">
+
+          <input type="text" name="Name" placeholder="Your Name" className="w-full px-4 py-3 rounded-xl border border-gray-300  focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required/>
+
+          <input type="email" name="Email" placeholder="Your Email" className="w-full px-4 py-3 rounded-xl border border-gray-300 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required/>
+
+          <textarea name="msg" rows="4" placeholder="Your Message" className="w-full px-4 py-3 rounded-xl border border-gray-300 outline-none resize-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200 transition" required></textarea>
+          <div className="relative">
+           <div className="absolute -inset-1 bg-linear-to-r from-blue-600 to-purple-500 blur opacity-35 -z-5"></div>
+          <button type="submit" className="w-full py-3 rounded-xl bg-linear-to-r from-blue-500 to-purple-600  text-white font-semibold hover:scale-[1.02] transition-transform" >
+            Send Message 
+          </button>
+          </div>
+        </form>
+        <span id="success" className="text-green-600 text-sm mt-3 block"></span>
+      </div>
     </div>
-            <div className=' flex flex-col items-center md:items-start lg:items-start justify-center h-50 md:h-70 lg:h-80'>
-                <form action="" onClick={handleSubmit} className="flex flex-col  justify-center">
-                    <input type="text" name="Name" placeholder="Enter your name" className="w-90 px-1 py-2 rounded-md border border-gray-400 text-gray-800 placeholder-gray-500 outline-none focus:border-gray-600"/>
-                    <input type="email" name="Email" placeholder="Enter your email" className="w-90 px-1 py-2 rounded-md border border-gray-400 text-gray-800 placeholder-gray-500 outline-none focus:border-gray-600 mt-2"/>
-                    <textarea name="msg" id="message" className="w-full px-1 py-2  border border-gray-400 rounded-md text-gray-800 placeholder-gray-500 outline-none resize-none focus:border-gray-600 mt-2" placeholder="enter your msg"></textarea>
-                    <button type="submit" style={{width:"60px",color:"black", border:"1px solid black",boxShadow:"none", marginTop:"10px" ,padding:"3px"}}>Send</button>
-                </form>
-            </div>
-        </div>
+
+  </div>
+</div>
+
         </>
     )
 }

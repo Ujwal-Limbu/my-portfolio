@@ -23,7 +23,7 @@ function Technicalskill() {
                 <span className="text-teal-500">{item.logo}</span>
                 {item.name}
               </div>
-
+              
               <div className="text-sm text-gray-400">
                 Proficient
               </div>
